@@ -109,8 +109,4 @@ http://localhost:3000
 | DELETE | /api/tasks/:id | Delete task   |
 
 
----
 
-## ⭐ Support
-
-If you like this project, give it a ⭐ on GitHub!
